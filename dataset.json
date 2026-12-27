@@ -6,7 +6,8 @@
   "notes": [
    "バージョン違い（Game Size、ユニットVer.等）は親曲にまとめた",
    "283体操と音源再生（DJ/BGM）は数えない",
-   "フェス・合同ではシャニマスのアイドルが歌唱した曲だけを数える",
+   "フェス・合同ではシャニマス名義とシャニマス参加の合同曲だけを母数に数え、他ブランド・他コンテンツ名義の曲は参考記録として表示のみ（未回収一覧には載せない）",
+   "現地参加できない公演（無観客・オンライン・配信番組）は配信イベントカテゴリに分けた",
    "未披露曲は母数に含めない"
   ]
  },
@@ -30,7 +31,164 @@
    "id": "fes",
    "label": "フェス・合同",
    "default_on": false
+  },
+  {
+   "id": "stream",
+   "label": "配信イベント",
+   "default_on": false
   }
+ ],
+ "members": [
+  {
+   "id": "sc_風野灯織",
+   "name": "風野灯織",
+   "unit": "イルミネーションスターズ"
+  },
+  {
+   "id": "sc_櫻木真乃",
+   "name": "櫻木真乃",
+   "unit": "イルミネーションスターズ"
+  },
+  {
+   "id": "sc_八宮めぐる",
+   "name": "八宮めぐる",
+   "unit": "イルミネーションスターズ"
+  },
+  {
+   "id": "sc_白瀬咲耶",
+   "name": "白瀬咲耶",
+   "unit": "アンティーカ"
+  },
+  {
+   "id": "sc_田中摩美々",
+   "name": "田中摩美々",
+   "unit": "アンティーカ"
+  },
+  {
+   "id": "sc_月岡恋鐘",
+   "name": "月岡恋鐘",
+   "unit": "アンティーカ"
+  },
+  {
+   "id": "sc_三峰結華",
+   "name": "三峰結華",
+   "unit": "アンティーカ"
+  },
+  {
+   "id": "sc_幽谷霧子",
+   "name": "幽谷霧子",
+   "unit": "アンティーカ"
+  },
+  {
+   "id": "sc_有栖川夏葉",
+   "name": "有栖川夏葉",
+   "unit": "放課後クライマックスガールズ"
+  },
+  {
+   "id": "sc_小宮果穂",
+   "name": "小宮果穂",
+   "unit": "放課後クライマックスガールズ"
+  },
+  {
+   "id": "sc_西城樹里",
+   "name": "西城樹里",
+   "unit": "放課後クライマックスガールズ"
+  },
+  {
+   "id": "sc_園田智代子",
+   "name": "園田智代子",
+   "unit": "放課後クライマックスガールズ"
+  },
+  {
+   "id": "sc_杜野凛世",
+   "name": "杜野凛世",
+   "unit": "放課後クライマックスガールズ"
+  },
+  {
+   "id": "sc_大崎甘奈",
+   "name": "大崎甘奈",
+   "unit": "アルストロメリア"
+  },
+  {
+   "id": "sc_大崎甜花",
+   "name": "大崎甜花",
+   "unit": "アルストロメリア"
+  },
+  {
+   "id": "sc_桑山千雪",
+   "name": "桑山千雪",
+   "unit": "アルストロメリア"
+  },
+  {
+   "id": "sc_和泉愛依",
+   "name": "和泉愛依",
+   "unit": "ストレイライト"
+  },
+  {
+   "id": "sc_芹沢あさひ",
+   "name": "芹沢あさひ",
+   "unit": "ストレイライト"
+  },
+  {
+   "id": "sc_黛冬優子",
+   "name": "黛冬優子",
+   "unit": "ストレイライト"
+  },
+  {
+   "id": "sc_浅倉透",
+   "name": "浅倉透",
+   "unit": "ノクチル"
+  },
+  {
+   "id": "sc_市川雛菜",
+   "name": "市川雛菜",
+   "unit": "ノクチル"
+  },
+  {
+   "id": "sc_樋口円香",
+   "name": "樋口円香",
+   "unit": "ノクチル"
+  },
+  {
+   "id": "sc_福丸小糸",
+   "name": "福丸小糸",
+   "unit": "ノクチル"
+  },
+  {
+   "id": "sc_七草にちか",
+   "name": "七草にちか",
+   "unit": "シーズ"
+  },
+  {
+   "id": "sc_緋田美琴",
+   "name": "緋田美琴",
+   "unit": "シーズ"
+  },
+  {
+   "id": "sc_斑鳩ルカ",
+   "name": "斑鳩ルカ",
+   "unit": "コメティック"
+  },
+  {
+   "id": "sc_鈴木羽那",
+   "name": "鈴木羽那",
+   "unit": "コメティック"
+  },
+  {
+   "id": "sc_郁田はるき",
+   "name": "郁田はるき",
+   "unit": "コメティック"
+  }
+ ],
+ "units": [
+  "イルミネーションスターズ",
+  "アンティーカ",
+  "放課後クライマックスガールズ",
+  "アルストロメリア",
+  "ストレイライト",
+  "ノクチル",
+  "シーズ",
+  "コメティック"
  ],
  "shows": [
   {
@@ -44,7 +202,14 @@
    "song_ids": [
     "sc_spread_the_wings",
     "sc_multicolored_sky"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0491",
@@ -57,7 +222,16 @@
    "song_ids": [
     "sc_spread_the_wings",
     "sc_multicolored_sky"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0495",
@@ -70,7 +244,14 @@
    "song_ids": [
     "sc_spread_the_wings",
     "sc_multicolored_sky"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0496",
@@ -83,7 +264,16 @@
    "song_ids": [
     "sc_spread_the_wings",
     "sc_multicolored_sky"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0499",
@@ -96,6 +286,15 @@
    "song_ids": [
     "sc_ヒカリのdestination",
     "sc_虹になれ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -109,6 +308,15 @@
    "song_ids": [
     "sc_ヒカリのdestination",
     "sc_虹になれ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -122,6 +330,17 @@
    "song_ids": [
     "sc_バベルシティグレイス",
     "sc_幻惑silhouette"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -135,6 +354,17 @@
    "song_ids": [
     "sc_バベルシティグレイス",
     "sc_幻惑silhouette"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -149,6 +379,15 @@
     "sc_spread_the_wings",
     "sc_ヒカリのdestination",
     "sc_虹になれ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -162,6 +401,17 @@
    "song_ids": [
     "sc_夢咲きafter_school",
     "sc_太陽キッス"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -175,6 +425,17 @@
    "song_ids": [
     "sc_夢咲きafter_school",
     "sc_太陽キッス"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -188,6 +449,14 @@
    "song_ids": [
     "sc_アルストロメリア",
     "sc_ハピリリ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -201,6 +470,14 @@
    "song_ids": [
     "sc_アルストロメリア",
     "sc_ハピリリ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -225,6 +502,31 @@
     "sc_lets_get_a_chance",
     "sc_ambitious_eve",
     "sc_multicolored_sky"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア"
    ]
   },
   {
@@ -249,6 +551,31 @@
     "sc_lets_get_a_chance",
     "sc_ambitious_eve",
     "sc_multicolored_sky"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア"
    ]
   },
   {
@@ -273,6 +600,31 @@
     "sc_lets_get_a_chance",
     "sc_ambitious_eve",
     "sc_multicolored_sky"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア"
    ]
   },
   {
@@ -286,7 +638,17 @@
    "song_ids": [
     "sc_ambitious_eve",
     "sc_いつか_shiny_days"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0584",
@@ -299,7 +661,19 @@
    "song_ids": [
     "sc_ambitious_eve",
     "sc_いつか_shiny_days"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0589",
@@ -312,7 +686,17 @@
    "song_ids": [
     "sc_ambitious_eve",
     "sc_いつか_shiny_days"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0590",
@@ -325,7 +709,19 @@
    "song_ids": [
     "sc_ambitious_eve",
     "sc_いつか_shiny_days"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0595",
@@ -338,6 +734,15 @@
    "song_ids": [
     "sc_we_can_go_now",
     "sc_トライアングル"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -351,6 +756,15 @@
    "song_ids": [
     "sc_we_can_go_now",
     "sc_トライアングル"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -364,7 +778,27 @@
    "song_ids": [
     "sc_ambitious_eve",
     "sc_spread_the_wings"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0605",
@@ -377,6 +811,17 @@
    "song_ids": [
     "sc_neo_theory_fantasy",
     "sc_ラビリンスレジスタンス"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -390,6 +835,17 @@
    "song_ids": [
     "sc_neo_theory_fantasy",
     "sc_ラビリンスレジスタンス"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -403,6 +859,17 @@
    "song_ids": [
     "sc_ビーチブレイバー",
     "sc_よりみちサンセット"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -416,6 +883,17 @@
    "song_ids": [
     "sc_ビーチブレイバー",
     "sc_よりみちサンセット"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -435,6 +913,25 @@
     "sc_wandering_dream_chaser",
     "sc_ambitious_eve",
     "sc_いつか_shiny_days"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "ストレイライト"
    ]
   },
   {
@@ -454,6 +951,26 @@
     "sc_wandering_dream_chaser",
     "sc_ambitious_eve",
     "sc_いつか_shiny_days"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_三峰結華",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト"
    ]
   },
   {
@@ -467,6 +984,15 @@
    "song_ids": [
     "sc_bloomy",
     "sc_love_addiction"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -480,6 +1006,15 @@
    "song_ids": [
     "sc_bloomy",
     "sc_love_addiction"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -493,6 +1028,15 @@
    "song_ids": [
     "sc_wandering_dream_chaser",
     "sc_transcending_the_world"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -506,6 +1050,15 @@
    "song_ids": [
     "sc_wandering_dream_chaser",
     "sc_transcending_the_world"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -523,6 +1076,35 @@
     "sc_バベルシティグレイス",
     "sc_wandering_dream_chaser",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト"
    ]
   },
   {
@@ -541,6 +1123,35 @@
     "sc_bloomy",
     "sc_wandering_dream_chaser",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト"
    ]
   },
   {
@@ -550,9 +1161,18 @@
    "name": "フジテレビ『この指と～まれ！season4 TIFオンライン2020直前SP』",
    "date": "2020-09-25",
    "venue": "フジテレビ",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "sc_wandering_dream_chaser"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -562,13 +1182,28 @@
    "name": "TOKYO IDOL FESTIVAL オンライン 2020 Day1",
    "date": "2020-10-02",
    "venue": "生配信番組",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "sc_バベルシティグレイス",
     "sc_neo_theory_fantasy",
     "sc_wandering_dream_chaser",
     "sc_transcending_the_world",
     "sc_lets_get_a_chance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "ストレイライト"
    ]
   },
   {
@@ -578,11 +1213,18 @@
    "name": "SONGS OF TOKYO Festival 2020 Part2",
    "date": "2020-10-25",
    "venue": "NHKワールドJAPANなどで配信(会場:東京・NHKホール・収録)",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "sc_spread_the_wings",
     "765as_なんどでも笑おう"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0666",
@@ -591,7 +1233,7 @@
    "name": "DAY1",
    "date": "2020-10-31",
    "venue": "リアルタイム配信(会場:千葉・幕張メッセイベントホール)",
-   "category": "solo",
+   "category": "stream",
    "song_ids": [
     "sc_wandering_dream_chaser",
     "sc_destined_rival",
@@ -611,6 +1253,40 @@
     "sc_futurity_smile",
     "sc_spread_the_wings",
     "sc_シャイノグラフィ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -620,7 +1296,7 @@
    "name": "DAY2",
    "date": "2020-11-01",
    "venue": "リアルタイム配信(会場:千葉・幕張メッセイベントホール)",
-   "category": "solo",
+   "category": "stream",
    "song_ids": [
     "sc_hide_attack",
     "sc_transcending_the_world",
@@ -640,6 +1316,39 @@
     "sc_futurity_smile",
     "sc_spread_the_wings",
     "sc_シャイノグラフィ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -649,10 +1358,15 @@
    "name": "「アイドルマスター ポップリンクス」ポプマス生配信 特別版！〜みんなでPOPLINKS TUNE!!!!! SP〜",
    "date": "2021-02-07",
    "venue": "リアルタイム配信(配信：ニコニコ生放送、YouTube、Periscope／会場：？？？)",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "765as_poplinks_tune"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0677",
@@ -681,6 +1395,38 @@
     "sc_いつか_shiny_days",
     "sc_multicolored_sky",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -713,6 +1459,39 @@
     "sc_いつか_shiny_days",
     "sc_multicolored_sky",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -748,6 +1527,39 @@
     "sc_resonance",
     "sc_ambitious_eve",
     "sc_シャイノグラフィ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -783,6 +1595,39 @@
     "sc_resonance",
     "sc_ambitious_eve",
     "sc_シャイノグラフィ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -818,6 +1663,40 @@
     "sc_resonance",
     "sc_color_days",
     "sc_dye_the_sky"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -827,7 +1706,7 @@
    "name": "DAY2",
    "date": "2021-04-25",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：東京・東京ガーデンシアター)",
-   "category": "solo",
+   "category": "stream",
    "song_ids": [
     "sc_リフレクトサイン",
     "sc_プラニスフィア_planisphere",
@@ -853,6 +1732,39 @@
     "sc_resonance",
     "sc_color_days",
     "sc_dye_the_sky"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -888,6 +1800,41 @@
     "sc_multicolored_sky",
     "sc_color_days",
     "sc_resonance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -923,6 +1870,42 @@
     "765as_なんどでも笑おう",
     "sc_color_days",
     "sc_resonance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -932,10 +1915,19 @@
    "name": "「THE IDOLM@STER SHINY COLORS L@YERED WING 02」発売記念イベント【第一回】",
    "date": "2021-06-06",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：？？？)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "sc_prisism",
     "sc_スマイルシンフォニア"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -945,10 +1937,19 @@
    "name": "「THE IDOLM@STER SHINY COLORS L@YERED WING 02」発売記念イベント【第二回】",
    "date": "2021-06-06",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：？？？)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "sc_prisism",
     "sc_スマイルシンフォニア"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -958,10 +1959,20 @@
    "name": "「THE IDOLM@STER SHINY COLORS L@YERED WING 03」発売記念イベント【第一回】",
    "date": "2021-06-20",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：？？？)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "sc_abyss_of_conflict",
     "sc_革命進化論"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -971,10 +1982,20 @@
    "name": "「THE IDOLM@STER SHINY COLORS L@YERED WING 03」発売記念イベント【第二回】",
    "date": "2021-06-20",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：？？？)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "sc_abyss_of_conflict",
     "sc_革命進化論"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -984,11 +2005,16 @@
    "name": "「Bilibili World2021上海×日本特設会場」アイドルマスター特別ステージ",
    "date": "2021-07-11",
    "venue": "リアルタイム配信(配信BiliBili／会場：？？？)",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "sc_ありったけの輝きで",
     "765as_なんどでも笑おう"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0698",
@@ -997,10 +2023,21 @@
    "name": "「THE IDOLM@STER SHINY COLORS L@YERED WING 04」発売記念イベント【第一回】",
    "date": "2021-07-25",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：？？？)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "sc_クライマックスアイランド",
     "sc_拝啓タイムカプセル"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -1010,10 +2047,21 @@
    "name": "「THE IDOLM@STER SHINY COLORS L@YERED WING 04」発売記念イベント【第二回】",
    "date": "2021-07-25",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：？？？)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "sc_クライマックスアイランド",
     "sc_拝啓タイムカプセル"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -1023,10 +2071,19 @@
    "name": "「THE IDOLM@STER SHINY COLORS L@YERED WING 05」発売記念イベント【第一回】",
    "date": "2021-09-19",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：？？？)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "sc_パステルカラー_パスカラカラー",
     "sc_ラブボナペティート"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -1036,10 +2093,19 @@
    "name": "「THE IDOLM@STER SHINY COLORS L@YERED WING 05」発売記念イベント【第二回】",
    "date": "2021-09-19",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：？？？)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "sc_パステルカラー_パスカラカラー",
     "sc_ラブボナペティート"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -1049,12 +2115,18 @@
    "name": "スタマス発売直前！アイドルマスター スターリットシーズン　スペシャルトーク＆ステージ",
    "date": "2021-10-11",
    "venue": "リアルタイム配信(スペシャルステージ配信ASOBISTAGE／会場：東京・MIRAIKEN studio)",
-   "category": "release",
+   "category": "stream",
    "song_ids": [
     "765as_the_idolmster",
     "765as_ready",
     "765as_grtitude"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_杜野凛世"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0709",
@@ -1063,7 +2135,7 @@
    "name": "DAY1",
    "date": "2021-10-23",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：東京・MIRAIKEN studio)",
-   "category": "solo",
+   "category": "stream",
    "song_ids": [
     "sc_color_days",
     "sc_sweetstep",
@@ -1085,6 +2157,25 @@
     "sc_abyss_of_conflict",
     "sc_バベルシティグレイス",
     "sc_futurity_smile"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_幽谷霧子",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "アルストロメリア",
+    "シーズ"
    ]
   },
   {
@@ -1094,7 +2185,7 @@
    "name": "DAY2",
    "date": "2021-10-24",
    "venue": "リアルタイム配信(配信ASOBISTAGE／会場：東京・MIRAIKEN studio)",
-   "category": "solo",
+   "category": "stream",
    "song_ids": [
     "sc_シャイノグラフィ",
     "sc_ambitious_eve",
@@ -1119,6 +2210,28 @@
     "sc_クライマックスアイランド",
     "sc_五ツ座流星群",
     "sc_いつか_shiny_days"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -1132,6 +2245,16 @@
    "song_ids": [
     "sc_僕らだけの未来の空",
     "sc_今しかない瞬間を"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "ノクチル"
    ]
   },
   {
@@ -1145,6 +2268,16 @@
    "song_ids": [
     "sc_僕らだけの未来の空",
     "sc_今しかない瞬間を"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "ノクチル"
    ]
   },
   {
@@ -1158,6 +2291,14 @@
    "song_ids": [
     "sc_oh_my_god",
     "sc_fly_and_fly"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "シーズ"
    ]
   },
   {
@@ -1171,6 +2312,14 @@
    "song_ids": [
     "sc_oh_my_god",
     "sc_fly_and_fly"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "シーズ"
    ]
   },
   {
@@ -1192,6 +2341,27 @@
     "sc_いつだって僕らは",
     "sc_今しかない瞬間を",
     "sc_lets_get_a_chance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -1212,6 +2382,26 @@
     "sc_fly_and_fly",
     "sc_multicolored_sky",
     "sc_神様は死んだって"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "シーズ"
    ]
   },
   {
@@ -1245,6 +2435,41 @@
     "sc_resonance",
     "sc_シャイノグラフィ",
     "sc_虹の行方"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -1278,6 +2503,42 @@
     "sc_multicolored_sky",
     "sc_いつか_shiny_days",
     "sc_daybreak_age"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -1291,7 +2552,13 @@
    "song_ids": [
     "765as_session",
     "765as_grtitude"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0751",
@@ -1314,6 +2581,42 @@
     "765as_voyger",
     "765as_poplinks_tune",
     "765as_なんどでも笑おう"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -1323,11 +2626,17 @@
    "name": "DAY2",
    "date": "2022-07-03",
    "venue": "リアルタイム配信・一部事前収録(配信dTV、PIA LIVE STREAM、ASOBISTAGE、Streaming+、Veeps)",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "sc_spread_the_wings",
     "765as_voyger"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_黛冬優子"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0778",
@@ -1343,6 +2652,16 @@
     "sc_another_rampage",
     "sc_シャイノグラフィ",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_七草にちか"
+   ],
+   "unit_names": [
+    "ストレイライト",
+    "シーズ"
    ]
   },
   {
@@ -1372,6 +2691,27 @@
     "sc_oh_my_god",
     "sc_sweetstep",
     "sc_futurity_smile"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -1400,6 +2740,26 @@
     "sc_black_reverie",
     "sc_シャイノグラフィ",
     "sc_futurity_smile"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -1419,6 +2779,21 @@
     "sc_僕らだけの未来の空",
     "sc_今しかない瞬間を",
     "sc_相合学舎"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "ノクチル"
    ]
   },
   {
@@ -1452,6 +2827,29 @@
     "sc_ビーチブレイバー",
     "sc_daybreak_age",
     "sc_ambitious_eve"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "シーズ"
    ]
   },
   {
@@ -1487,6 +2885,29 @@
     "sc_ヒカリのdestination",
     "sc_dye_the_sky",
     "sc_ambitious_eve"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "シーズ"
    ]
   },
   {
@@ -1499,6 +2920,15 @@
    "category": "fes",
    "song_ids": [
     "sc_sweet_memories"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "アルストロメリア"
    ]
   },
   {
@@ -1514,6 +2944,15 @@
     "sc_ラブボナペティート",
     "sc_パステルカラー_パスカラカラー",
     "sc_ダブルイフェクト"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -1530,6 +2969,15 @@
     "sc_another_rampage",
     "sc_transcending_the_world",
     "sc_timeless_shooting_star"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -1549,6 +2997,25 @@
     "sc_overdrive_emotion",
     "sc_虹の行方",
     "sc_daybreak_age"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_七草にちか"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "放課後クライマックスガールズ",
+    "ストレイライト"
    ]
   },
   {
@@ -1568,6 +3035,25 @@
     "sc_アスファルトを鳴らして",
     "sc_虹の行方",
     "sc_daybreak_age"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "アルストロメリア",
+    "ノクチル"
    ]
   },
   {
@@ -1581,20 +3067,41 @@
    "song_ids": [
     "sc_resonance",
     "sc_ビーチブレイバー",
+    "sc_僕らだけの未来の空",
+    "sc_絶対正義_every_day",
+    "sc_transcending_the_world"
+   ],
+   "reference_song_ids": [
     "765as_shiny_smile",
     "sidem_夏時間グラフィティ",
-    "sc_僕らだけの未来の空",
     "ml_秘密のメモリーズ",
     "sidem_jokerオールマイティ",
     "765as_im_so_free",
     "765as_ラブリ",
-    "sc_絶対正義_every_day",
     "cg_スパイスパラダイス",
     "cg_ハイファイデイズ",
-    "sc_transcending_the_world",
     "cg_trancing_pulse",
     "765as_crystloud",
     "765as_アイ_must_go"
+   ],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -1607,8 +3114,13 @@
    "category": "fes",
    "song_ids": [
     "sc_シャイノグラフィ",
-    "cg_あんきら狂騒曲",
     "sc_ラブボナペティート",
+    "sc_純白トロイメライ",
+    "sc_fly_and_fly",
+    "sc_happy_funny_lucky"
+   ],
+   "reference_song_ids": [
+    "cg_あんきら狂騒曲",
     "sidem_pavé_étoiles",
     "765as_キラメキラリ",
     "765as_きゅんっヴァンパイアガール",
@@ -1618,13 +3130,31 @@
     "sidem_friendly_smile",
     "876_alive",
     "ml_dans_lobscurité",
-    "sc_純白トロイメライ",
     "cg_バベル",
-    "sc_fly_and_fly",
-    "sc_happy_funny_lucky",
     "sidem_moon_nightのせいにして",
     "765as_crystloud",
     "765as_msterpiece"
+   ],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "シーズ"
    ]
   },
   {
@@ -1667,6 +3197,42 @@
     "sc_resonance",
     "sc_いつか_shiny_days",
     "sc_multicolored_sky"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -1709,6 +3275,44 @@
     "sc_spread_the_wings",
     "sc_dye_the_sky",
     "sc_multicolored_sky"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -1723,7 +3327,16 @@
     "sc_プラニスフィア_planisphere",
     "sc_multicolored_sky",
     "sc_spread_the_wings"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_小宮果穂",
+    "sc_大崎甘奈",
+    "sc_芹沢あさひ",
+    "sc_樋口円香"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0829",
@@ -1765,6 +3378,38 @@
     "sc_過純性ブリーチ",
     "sc_lets_get_a_chance",
     "sc_ありったけの輝きで"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アルストロメリア",
+    "シーズ"
    ]
   },
   {
@@ -1809,6 +3454,39 @@
     "sc_わたしの主人公はわたしだから",
     "sc_シャイノグラフィ",
     "sc_damascus_cocktail"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "ストレイライト"
    ]
   },
   {
@@ -1832,6 +3510,30 @@
     "sc_メッセージ",
     "sc_love_letter",
     "sc_グラデーション"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア"
    ]
   },
   {
@@ -1855,6 +3557,29 @@
     "sc_メッセージ",
     "sc_love_letter",
     "sc_グラデーション"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア"
    ]
   },
   {
@@ -1864,12 +3589,20 @@
    "name": "THE IDOLM@STER SHINY COLORS 5.5th Anniversary LIVE 星が見上げた空 開催直前スペシャル配信",
    "date": "2023-10-06",
    "venue": "リアルタイム配信(配信ASOBISTAGE、YouTube Live／会場：東京・MIRAIKEN studio)",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "sc_oh_my_god",
     "sc_color_days",
     "sc_fly_and_fly",
     "sc_lets_get_a_chance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "シーズ"
    ]
   },
   {
@@ -1906,6 +3639,27 @@
     "sc_wandering_dream_chaser",
     "sc_multicolored_sky",
     "sc_虹の行方"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -1943,6 +3697,35 @@
     "sc_無自覚アプリオリ",
     "sc_ヒカリのdestination",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "コメティック"
    ]
   },
   {
@@ -1952,12 +3735,17 @@
    "name": "異次元フェス開催記念音楽番組　MUSIC BIGBANG！",
    "date": "2023-12-08",
    "venue": "アイドルマスター公式YouTubeチャンネル「アイマスチャンネル」／ラブライブ！シリーズ公式YouTubeチャンネル",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "sc_合縁事変",
     "sc_wandering_dream_chaser",
     "765as_異次元bigbang"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_黛冬優子"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0865",
@@ -1970,19 +3758,43 @@
    "song_ids": [
     "sc_spread_the_wings",
     "sc_今しかない瞬間を",
-    "ll_we_will",
     "sc_アルストロメリア",
     "sc_ラブボナペティート",
     "sc_abyss_of_conflict",
     "sc_oh_my_god",
-    "ll_guilty_night_guilty_kiss",
     "sc_dye_the_sky",
-    "ll_miracle_new_story",
     "765as_session",
+    "765as_異次元bigbang"
+   ],
+   "reference_song_ids": [
+    "ll_we_will",
+    "ll_guilty_night_guilty_kiss",
+    "ll_miracle_new_story",
     "ml_アライブファクター",
     "ll_colorful_dreams_smiles",
-    "ll_bokura_wa_ima_no_naka_de",
-    "765as_異次元bigbang"
+    "ll_bokura_wa_ima_no_naka_de"
+   ],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "アルストロメリア",
+    "ノクチル",
+    "シーズ"
    ]
   },
   {
@@ -1996,20 +3808,44 @@
    "song_ids": [
     "sc_シャイノグラフィ",
     "sc_学祭革命夜明け前",
-    "ll_nijiiro_passions",
     "sc_happy_funny_lucky",
     "sc_キャットスクワッド",
-    "ll_my_mai_tonight",
     "sc_wandering_dream_chaser",
     "sc_無自覚アプリオリ",
-    "ll_fortune_movie",
     "sc_tracing_defender",
+    "765as_異次元bigbang"
+   ],
+   "reference_song_ids": [
+    "ll_nijiiro_passions",
+    "ll_my_mai_tonight",
+    "ll_fortune_movie",
     "ml_ハーモニクス",
     "ll_ryoran_victory_road",
     "ml_thank_you",
     "ll_snow_halation",
-    "765as_msterpiece",
-    "765as_異次元bigbang"
+    "765as_msterpiece"
+   ],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "放課後クライマックスガールズ",
+    "ストレイライト",
+    "コメティック"
    ]
   },
   {
@@ -2033,6 +3869,27 @@
     "sc_無自覚アプリオリ",
     "sc_くだらないや",
     "sc_平行線の美学"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2056,6 +3913,27 @@
     "sc_無自覚アプリオリ",
     "sc_くだらないや",
     "sc_平行線の美学"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2073,6 +3951,18 @@
     "sc_平行線の美学",
     "sc_brightest_white",
     "sc_無自覚アプリオリ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_八宮めぐる",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "コメティック"
    ]
   },
   {
@@ -2090,6 +3980,21 @@
     "sc_start_up_stand_up",
     "sc_太陽キッス",
     "sc_timeless_shooting_star"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "ストレイライト"
    ]
   },
   {
@@ -2135,6 +4040,44 @@
     "sc_太陽キッス",
     "sc_虹になれ",
     "sc_lets_get_a_chance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2180,6 +4123,46 @@
     "sc_太陽キッス",
     "sc_bloomy",
     "sc_lets_get_a_chance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2224,6 +4207,44 @@
     "sc_わたしの主人公はわたしだから",
     "sc_あの花のように",
     "sc_lets_get_a_chance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2268,6 +4289,45 @@
     "sc_夢咲きafter_school",
     "sc_あの花のように",
     "sc_lets_get_a_chance"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2307,6 +4367,46 @@
     "sc_shiny_stories",
     "sc_multicolored_sky",
     "sc_wandering_dream_chaser"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2346,6 +4446,47 @@
     "sc_shiny_stories",
     "sc_multicolored_sky",
     "sc_wandering_dream_chaser"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2361,6 +4502,14 @@
     "sc_fly_and_fly",
     "sc_dye_the_sky",
     "sc_fashionable"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "シーズ"
    ]
   },
   {
@@ -2373,6 +4522,17 @@
    "category": "release",
    "song_ids": [
     "sc_文明開花輪舞_-シティハレルヤ-"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -2385,6 +4545,17 @@
    "category": "release",
    "song_ids": [
     "sc_文明開花輪舞_-シティハレルヤ-"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -2402,6 +4573,14 @@
     "sc_bouncy_girl",
     "sc_dye_the_sky",
     "sc_fashionable"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "シーズ"
    ]
   },
   {
@@ -2411,11 +4590,21 @@
    "name": "283 PRODUCTION MUSIC SCENE",
    "date": "2024-08-31",
    "venue": "アイドルマスターチャンネル(YouTube 公式チャンネル)で配信",
-   "category": "solo",
+   "category": "stream",
    "song_ids": [
     "sc_僕らだけの未来の空",
     "sc_青空",
     "sc_いつだって僕らは"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "ノクチル"
    ]
   },
   {
@@ -2432,6 +4621,24 @@
     "sc_いつだって僕らは",
     "sc_ツバサグラビティ",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アルストロメリア",
+    "ノクチル"
    ]
   },
   {
@@ -2444,7 +4651,16 @@
    "category": "fes",
    "song_ids": [
     "sc_プリズムフレア"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_三峰結華",
+    "sc_小宮果穂",
+    "sc_大崎甘奈",
+    "sc_黛冬優子"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L0957",
@@ -2482,6 +4698,46 @@
     "sc_links",
     "sc_サマーサマーオーシャンパーリィバケーション",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2520,6 +4776,46 @@
     "sc_グッバイ",
     "sc_サマーサマーオーシャンパーリィバケーション",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2535,6 +4831,28 @@
     "sc_時限式狂騒ワンダーランド",
     "sc_links",
     "sc_happier"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "ストレイライト",
+    "シーズ"
    ]
   },
   {
@@ -2550,6 +4868,28 @@
     "sc_時限式狂騒ワンダーランド",
     "sc_links",
     "sc_happier"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "ストレイライト",
+    "シーズ"
    ]
   },
   {
@@ -2562,6 +4902,16 @@
    "category": "release",
    "song_ids": [
     "sc_放課後マギア"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -2574,6 +4924,16 @@
    "category": "release",
    "song_ids": [
     "sc_放課後マギア"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -2586,6 +4946,15 @@
    "category": "release",
    "song_ids": [
     "sc_アスタラブビスタ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -2598,6 +4967,15 @@
    "category": "release",
    "song_ids": [
     "sc_アスタラブビスタ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -2610,6 +4988,16 @@
    "category": "release",
    "song_ids": [
     "sc_いつかのキミへ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "ノクチル"
    ]
   },
   {
@@ -2622,6 +5010,16 @@
    "category": "release",
    "song_ids": [
     "sc_いつかのキミへ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "ノクチル"
    ]
   },
   {
@@ -2634,6 +5032,17 @@
    "category": "solo",
    "song_ids": [
     "sc_夢咲きafter_school"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -2657,6 +5066,20 @@
     "sc_アルストロメリア",
     "sc_spread_the_wings",
     "sc_星の声"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "アルストロメリア",
+    "ノクチル"
    ]
   },
   {
@@ -2680,6 +5103,20 @@
     "sc_reflection",
     "sc_spread_the_wings",
     "sc_星の声"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "アルストロメリア",
+    "ノクチル"
    ]
   },
   {
@@ -2711,6 +5148,18 @@
     "sc_heads_or_tails",
     "sc_無自覚アプリオリ",
     "sc_cmon_join_us"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2742,6 +5191,18 @@
     "sc_heads_or_tails",
     "sc_無自覚アプリオリ",
     "sc_cmon_join_us"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2773,6 +5234,18 @@
     "sc_happier",
     "sc_look_up_to_the_sky",
     "sc_愛なview"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2805,6 +5278,18 @@
     "sc_フェアリーガール",
     "sc_愛なview",
     "sc_13"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -2817,6 +5302,15 @@
    "category": "release",
    "song_ids": [
     "sc_cyber_parkour"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -2829,6 +5323,15 @@
    "category": "release",
    "song_ids": [
     "sc_cyber_parkour"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -2841,6 +5344,14 @@
    "category": "release",
    "song_ids": [
     "sc_monochromatic"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "シーズ"
    ]
   },
   {
@@ -2853,6 +5364,14 @@
    "category": "release",
    "song_ids": [
     "sc_monochromatic"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "シーズ"
    ]
   },
   {
@@ -2868,6 +5387,15 @@
     "sc_パステルカラー_パスカラカラー",
     "sc_アルストロメリア",
     "sc_メッセージ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪"
+   ],
+   "unit_names": [
+    "アルストロメリア"
    ]
   },
   {
@@ -2884,6 +5412,16 @@
     "sc_links",
     "sc_wandering_dream_chaser",
     "sc_one_star"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_小宮果穂",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -2896,6 +5434,15 @@
    "category": "release",
    "song_ids": [
     "sc_starry_place"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -2908,6 +5455,15 @@
    "category": "release",
    "song_ids": [
     "sc_starry_place"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ"
    ]
   },
   {
@@ -2920,6 +5476,15 @@
    "category": "release",
    "song_ids": [
     "sc_泥濘鳴鳴"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "コメティック"
    ]
   },
   {
@@ -2932,6 +5497,15 @@
    "category": "release",
    "song_ids": [
     "sc_泥濘鳴鳴"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "コメティック"
    ]
   },
   {
@@ -2969,6 +5543,37 @@
     "sc_poison_berry_daughters",
     "sc_multicolored_sky",
     "sc_ツバサグラビティ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -3006,6 +5611,39 @@
     "sc_星の数だけ",
     "sc_ツバサグラビティ",
     "sc_想像のつばさ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -3015,7 +5653,7 @@
    "name": "MUSIC SCENE SPECIAL LIVE",
    "date": "2025-03-12",
    "venue": "アイドルマスターチャンネル(YouTube 公式チャンネル)で配信",
-   "category": "solo",
+   "category": "stream",
    "song_ids": [
     "sc_wandering_dream_chaser",
     "sc_hide_attack",
@@ -3024,6 +5662,15 @@
     "sc_transcending_the_world",
     "sc_ambitious_eve",
     "sc_links"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -3039,6 +5686,29 @@
     "sc_明日もbeautiful_day",
     "sc_青空",
     "sc_ハナムケのハナタバ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ノクチル",
+    "コメティック"
    ]
   },
   {
@@ -3054,6 +5724,29 @@
     "sc_明日もbeautiful_day",
     "sc_青空",
     "sc_ハナムケのハナタバ"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ノクチル",
+    "コメティック"
    ]
   },
   {
@@ -3081,6 +5774,17 @@
     "sc_shiny_stories",
     "sc_ヒカリのdestination",
     "sc_スマイルシンフォニア"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_小宮果穂"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -3108,6 +5812,17 @@
     "sc_星の数だけ",
     "sc_シャイノグラフィ",
     "sc_スマイルシンフォニア"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "ストレイライト"
    ]
   },
   {
@@ -3135,6 +5850,17 @@
     "sc_枕木の歌",
     "sc_ヒカリのdestination",
     "sc_スマイルシンフォニア"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_田中摩美々"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ"
    ]
   },
   {
@@ -3165,6 +5891,20 @@
     "sc_break_chain",
     "sc_千夜アリア",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "シーズ"
    ]
   },
   {
@@ -3195,6 +5935,20 @@
     "sc_雪月風花",
     "sc_ブレイクアウトセレンディピティ",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "シーズ"
    ]
   },
   {
@@ -3225,6 +5979,20 @@
     "sc_過純性ブリーチ",
     "sc_get_over",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "ストレイライト"
    ]
   },
   {
@@ -3256,6 +6024,21 @@
     "sc_進路は超銀河",
     "sc_sos",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "ストレイライト"
    ]
   },
   {
@@ -3273,6 +6056,18 @@
     "sc_いつだって僕らは",
     "sc_今しかない瞬間を",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "アルストロメリア",
+    "ノクチル"
    ]
   },
   {
@@ -3290,6 +6085,20 @@
     "sc_catch_the_breeze",
     "sc_dye_the_sky",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_八宮めぐる",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アルストロメリア",
+    "ノクチル"
    ]
   },
   {
@@ -3307,6 +6116,20 @@
     "sc_catch_the_breeze",
     "sc_dye_the_sky",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_八宮めぐる",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_浅倉透",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アルストロメリア",
+    "ノクチル"
    ]
   },
   {
@@ -3319,6 +6142,13 @@
    "category": "fes",
    "song_ids": [
     "sc_statice"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_浅倉透"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ"
    ]
   },
   {
@@ -3331,7 +6161,13 @@
    "category": "fes",
    "song_ids": [
     "765as_アイ_need_youfor_wonderful_story"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L1138",
@@ -3360,6 +6196,19 @@
     "sc_夢模様キャンバス",
     "sc_ルピラ",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "アルストロメリア",
+    "コメティック"
    ]
   },
   {
@@ -3389,6 +6238,19 @@
     "sc_dye_the_sky",
     "sc_無垢",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "アルストロメリア",
+    "コメティック"
    ]
   },
   {
@@ -3411,6 +6273,18 @@
     "sc_cleanclean_up",
     "sc_ハナムケのハナタバ",
     "sc_heads_or_tails"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -3429,6 +6303,20 @@
     "sc_時限式狂騒ワンダーランド",
     "sc_似セ者",
     "sc_星の声"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_幽谷霧子",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "コメティック"
    ]
   },
   {
@@ -3459,6 +6347,20 @@
     "sc_夢見鳥",
     "sc_いつかのキミへ",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "ノクチル"
    ]
   },
   {
@@ -3489,6 +6391,20 @@
     "sc_アスファルトを鳴らして",
     "sc_starry_place",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "ノクチル"
    ]
   },
   {
@@ -3503,6 +6419,16 @@
     "sc_バベルシティグレイス",
     "sc_時限式狂騒ワンダーランド",
     "sc_spread_the_wings"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_幽谷霧子"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -3542,6 +6468,46 @@
     "sc_spread_the_wings",
     "sc_シャイノグラフィ",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -3581,6 +6547,47 @@
     "sc_虹の行方",
     "sc_resonance",
     "sc_migratory_echoes"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "アルストロメリア",
+    "ストレイライト",
+    "ノクチル",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -3590,10 +6597,15 @@
    "name": "【アイマス】マコトーーク！【アイドルマスター】#アイのキセキWEEK",
    "date": "2025-12-11",
    "venue": "アイドルマスターチャンネル(YouTube 公式チャンネル)",
-   "category": "fes",
+   "category": "stream",
    "song_ids": [
     "765as_自転車"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L1209",
@@ -3605,16 +6617,21 @@
    "category": "fes",
    "song_ids": [
     "sc_虹の行方",
+    "sc_break_chain",
+    "sc_give_me_some_more",
+    "sc_heads_or_tails",
+    "sc_時限式狂騒ワンダーランド",
+    "765as_アイ_need_youfor_wonderful_story"
+   ],
+   "reference_song_ids": [
     "sidem_いとをかし一彩合彩",
     "ml_fruity_love",
     "ml_emergence_vibe",
     "ml_スペードのq",
-    "sc_break_chain",
     "cg_lovedestiny",
     "765as_アマテラス",
     "ml_blue_symphony",
     "sidem_sunny_day_perfect_day",
-    "sc_give_me_some_more",
     "765as_エージェント夜を往く",
     "sidem_もふデビうぉんてっど",
     "ml_love_is_game",
@@ -3623,16 +6640,35 @@
     "cg_君のステージ衣装本当は",
     "ml_推しってほんと",
     "765as_i_want",
-    "sc_heads_or_tails",
     "sidem_ultimate_flame",
-    "sc_時限式狂騒ワンダーランド",
     "ml_dance_in_the_light",
     "765as_紅白応援v_ビクトリー",
     "gakuen_howling_over_the_world",
     "sidem_宵闇のイリュージョン",
     "cg_ガールズインザフロンティア",
-    "ml_ジャングルパーティー",
-    "765as_アイ_need_youfor_wonderful_story"
+    "ml_ジャングルパーティー"
+   ],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "アルストロメリア",
+    "ストレイライト",
+    "シーズ",
+    "コメティック"
    ]
   },
   {
@@ -3646,23 +6682,26 @@
    "song_ids": [
     "sc_プリズムフレア",
     "sc_快盗vを見逃すな",
-    "cg_ラビューダトライアングル",
     "sc_365日のストーリー",
-    "ml_understand_understand",
     "sc_cyber_parkour",
+    "sc_shower_of_light",
+    "sc_わたしの主人公はわたしだから",
+    "sc_チョコデートサンデー",
+    "765as_アイ_need_youfor_wonderful_story"
+   ],
+   "reference_song_ids": [
+    "cg_ラビューダトライアングル",
+    "ml_understand_understand",
     "sidem_ray_of_light",
     "sidem_バーニンクールで輝いて",
     "cg_gossip_club",
     "765as_light_year_song",
-    "sc_shower_of_light",
     "sidem_compass_gripper",
     "sidem_スマイルエンゲージ",
     "cg_radio_happy",
     "cg_ギョーてんしーわーるど",
     "ml_upper_dog",
     "gakuen_冠菊",
-    "sc_わたしの主人公はわたしだから",
-    "sc_チョコデートサンデー",
     "ml_きまぐれユモレスク",
     "765as_99_nights",
     "765as_brave_star",
@@ -3672,8 +6711,30 @@
     "765as_ザライブ革命でshow",
     "sidem_ミュージアムジカ",
     "gakuen_キミとセミブルー",
-    "cg_純情midnight伝説",
-    "765as_アイ_need_youfor_wonderful_story"
+    "cg_純情midnight伝説"
+   ],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": [
+    "イルミネーションスターズ",
+    "アンティーカ",
+    "放課後クライマックスガールズ",
+    "ストレイライト",
+    "ノクチル"
    ]
   },
   {
@@ -3697,6 +6758,21 @@
     "sc_愚者の独白",
     "sc_the_last_pride",
     "sc_銀翼のアヴニール_-become_the_brave-"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -3720,6 +6796,21 @@
     "sc_秋の終わり僕の記憶",
     "sc_killermission",
     "sc_銀翼のアヴニール_-become_the_brave-"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -3743,6 +6834,21 @@
     "sc_migratory_echoes",
     "sc_銀翼のアヴニール_-become_the_brave-",
     "sc_バベルシティグレイス"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": [
+    "アンティーカ"
    ]
   },
   {
@@ -3760,6 +6866,19 @@
     "sc_太陽キッス",
     "sc_fashionable",
     "sc_プリズムフレア"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_七草にちか",
+    "sc_緋田美琴"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "シーズ"
    ]
   },
   {
@@ -3775,7 +6894,34 @@
     "sc_lit_up_my_sky",
     "sc_永遠色アーチ",
     "sc_sweetstep"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L1236",
@@ -3788,7 +6934,37 @@
    "song_ids": [
     "sc_感謝のコントレイル",
     "sc_sweetstep"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_L1247",
@@ -3815,6 +6991,16 @@
     "sc_resonance",
     "sc_start_up_stand_up",
     "sc_hide_attack"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "放課後クライマックスガールズ",
+    "ストレイライト"
    ]
   },
   {
@@ -3842,6 +7028,16 @@
     "sc_resonance",
     "sc_burn_burn",
     "sc_hide_attack"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "アンティーカ",
+    "ストレイライト"
    ]
   },
   {
@@ -3869,6 +7065,15 @@
     "sc_resonance",
     "sc_hide_attack",
     "sc_one_live_one_love"
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子"
+   ],
+   "unit_names": [
+    "ストレイライト"
    ]
   },
   {
@@ -3912,7 +7117,38 @@
     "sc_いつだって僕らは",
     "sc_愛しき日々",
     "sc_星の声"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_8th_live_ito_yume_2",
@@ -3955,7 +7191,39 @@
     "sc_anniversary",
     "sc_星が流れて",
     "sc_愛なview"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_e656e30e-e4a6-4f8e-84fe-ab83bc7f7eb8",
@@ -3970,7 +7238,14 @@
     "sc_泥濘鳴鳴",
     "sc_ハナムケのハナタバ",
     "sc_無自覚アプリオリ"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_f937ef42-f307-47f0-927d-8626e4d0f5fb_1",
@@ -3982,7 +7257,15 @@
    "category": "release",
    "song_ids": [
     "sc_カウントダウンラブ"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甜花",
+    "sc_黛冬優子",
+    "sc_七草にちか",
+    "sc_鈴木羽那"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_f937ef42-f307-47f0-927d-8626e4d0f5fb_2",
@@ -3994,7 +7277,15 @@
    "category": "release",
    "song_ids": [
     "sc_カウントダウンラブ"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_大崎甜花",
+    "sc_黛冬優子",
+    "sc_七草にちか",
+    "sc_鈴木羽那"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_animelo_summer_live_2026_-messenger-_1",
@@ -4008,7 +7299,14 @@
     "sc_koikyun",
     "sc_we_can_go_now",
     "sc_太陽キッス"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_shibuya_lovez_opening_series_lantis_dayz_2",
@@ -4022,7 +7320,15 @@
     "sc_いつだって僕らは",
     "sc_愛しき日々",
     "sc_シャイノグラフィ"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_20th_anniversary_more_re@lity_live_idol_world_super_festival_2026_1",
@@ -4033,19 +7339,26 @@
    "venue": "京王アリーナ TOKYO",
    "category": "fes",
    "song_ids": [
+    "sc_hide_attack",
+    "sc_oh_my_god",
+    "765as_ダンスダンスダンス"
+   ],
+   "reference_song_ids": [
     "gakuen_love_joy",
     "ml_marionetteは眠らない",
     "sidem_ray_of_light",
-    "sc_hide_attack",
-    "sc_oh_my_god",
     "961_エクストリームオーバードライブ",
     "cg_neon_sphere",
     "sidem_vsbelievers",
     "961_flame",
     "cg_2nd_side",
-    "ml_shamrock_vivace",
-    "765as_ダンスダンスダンス"
-   ]
+    "ml_shamrock_vivace"
+   ],
+   "cast_ids": [
+    "sc_芹沢あさひ",
+    "sc_緋田美琴"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_20th_anniversary_more_re@lity_live_idol_world_super_festival_2026_2",
@@ -4056,15 +7369,22 @@
    "venue": "京王アリーナ TOKYO",
    "category": "fes",
    "song_ids": [
+    "sc_夢見鳥",
+    "sc_13"
+   ],
+   "reference_song_ids": [
     "765as_crimson_lovers",
     "876_群青イニシエーション",
     "cg_rockin_emotion",
-    "sc_夢見鳥",
-    "sc_13",
     "cg_ガールズインザフロンティア",
     "gakuen_三分半の創世",
     "ml_アライブファクター"
-   ]
+   ],
+   "cast_ids": [
+    "sc_樋口円香",
+    "sc_斑鳩ルカ"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_20th_anniversary_more_re@lity_live_idol_world_super_festival_2026_3",
@@ -4075,17 +7395,24 @@
    "venue": "京王アリーナ TOKYO",
    "category": "fes",
    "song_ids": [
-    "cg_できたてevo_revo_generation",
     "sc_we_can_go_now",
     "765as_grtitude",
     "sc_ビーチブレイバー",
+    "sc_migratory_echoes",
+    "765as_アイ_need_youfor_wonderful_story"
+   ],
+   "reference_song_ids": [
+    "cg_できたてevo_revo_generation",
     "sidem_喜怒哀楽万国共通-burn_it_up-",
     "gakuen_campus_mode",
     "ml_rat_a_tat",
-    "sc_migratory_echoes",
-    "765as_shyshining",
-    "765as_アイ_need_youfor_wonderful_story"
-   ]
+    "765as_shyshining"
+   ],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_小宮果穂"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_animethon_2026_musicfes_アイドルマスター_シャイニーカラーズ出演_1",
@@ -4102,7 +7429,14 @@
     "sc_going_my_way",
     "sc_dye_the_sky",
     "sc_spread_the_wings"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_和泉愛依",
+    "sc_福丸小糸",
+    "sc_七草にちか"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_karma_naraku_発売記念イベント_1",
@@ -4114,7 +7448,13 @@
    "category": "release",
    "song_ids": [
     "sc_karma"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_幽谷霧子",
+    "sc_浅倉透"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_karma_naraku_発売記念イベント_2",
@@ -4126,7 +7466,13 @@
    "category": "release",
    "song_ids": [
     "sc_karma"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_幽谷霧子",
+    "sc_浅倉透"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_283_production_solo_live_collection_-master_showpiece-_1",
@@ -4179,7 +7525,39 @@
     "sc_正解な不正解",
     "sc_ハグルマヒマワリ",
     "sc_embers_glow"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_283_production_solo_live_collection_-master_showpiece-_2",
@@ -4232,7 +7610,39 @@
     "sc_最上級パンチライン",
     "sc_here_for_you",
     "sc_パラボラ"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_super_duper_dreamer_beast_mode_発売記念イベント_1",
@@ -4244,7 +7654,17 @@
    "category": "release",
    "song_ids": [
     "sc_super_duper_dreamer"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_田中摩美々",
+    "sc_西城樹里",
+    "sc_芹沢あさひ",
+    "sc_樋口円香",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_super_duper_dreamer_beast_mode_発売記念イベント_2",
@@ -4256,7 +7676,17 @@
    "category": "release",
    "song_ids": [
     "sc_super_duper_dreamer"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_田中摩美々",
+    "sc_西城樹里",
+    "sc_芹沢あさひ",
+    "sc_樋口円香",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_散花-sanka-_紅花-benibana-_発売記念イベント_1",
@@ -4268,7 +7698,16 @@
    "category": "release",
    "song_ids": [
     "sc_散花-sanka-"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_白瀬咲耶",
+    "sc_有栖川夏葉",
+    "sc_桑山千雪",
+    "sc_和泉愛依"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_散花-sanka-_紅花-benibana-_発売記念イベント_2",
@@ -4280,7 +7719,16 @@
    "category": "release",
    "song_ids": [
     "sc_散花-sanka-"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_白瀬咲耶",
+    "sc_有栖川夏葉",
+    "sc_桑山千雪",
+    "sc_和泉愛依"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_ボーダーレス_ノンストレス_oh_yeah_発売記念イベント_1",
@@ -4292,7 +7740,15 @@
    "category": "release",
    "song_ids": [
     "sc_ボーダーレスノンストレス"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_八宮めぐる",
+    "sc_月岡恋鐘",
+    "sc_小宮果穂",
+    "sc_市川雛菜"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_ボーダーレス_ノンストレス_oh_yeah_発売記念イベント_2",
@@ -4304,7 +7760,15 @@
    "category": "release",
    "song_ids": [
     "sc_ボーダーレスノンストレス"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_八宮めぐる",
+    "sc_月岡恋鐘",
+    "sc_小宮果穂",
+    "sc_市川雛菜"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_ring_ring_ringの魔法_街角メランコリー_発売記念イベント_1",
@@ -4316,7 +7780,13 @@
    "category": "release",
    "song_ids": [
     "sc_ring_ring_ringの魔法"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_ring_ring_ringの魔法_街角メランコリー_発売記念イベント_2",
@@ -4328,7 +7798,13 @@
    "category": "release",
    "song_ids": [
     "sc_ring_ring_ringの魔法"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_櫻木真乃",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_tokyo自由系_ガール_my_time_発売記念イベント_1",
@@ -4340,7 +7816,15 @@
    "category": "release",
    "song_ids": [
     "sc_tokyo自由系ガール"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_三峰結華",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_福丸小糸"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_the_idolm@ster_shiny_colors_song_for_prism_tokyo自由系_ガール_my_time_発売記念イベント_2",
@@ -4352,7 +7836,15 @@
    "category": "release",
    "song_ids": [
     "sc_tokyo自由系ガール"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_三峰結華",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_福丸小糸"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_shiny_the_first_refrac7ions_still_blue_1",
@@ -4393,7 +7885,38 @@
     "sc_2400_lazy_blue",
     "sc_spread_the_wings",
     "sc_overlay_of_hopes"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   },
   {
    "id": "sh_shiny_the_first_refrac7ions_still_blue_2",
@@ -4434,7 +7957,39 @@
     "sc_キミ恋cue世主",
     "sc_spread_the_wings",
     "sc_overlay_of_hopes"
-   ]
+   ],
+   "reference_song_ids": [],
+   "cast_ids": [
+    "sc_風野灯織",
+    "sc_櫻木真乃",
+    "sc_八宮めぐる",
+    "sc_白瀬咲耶",
+    "sc_田中摩美々",
+    "sc_月岡恋鐘",
+    "sc_三峰結華",
+    "sc_幽谷霧子",
+    "sc_有栖川夏葉",
+    "sc_小宮果穂",
+    "sc_西城樹里",
+    "sc_園田智代子",
+    "sc_杜野凛世",
+    "sc_大崎甘奈",
+    "sc_大崎甜花",
+    "sc_桑山千雪",
+    "sc_和泉愛依",
+    "sc_芹沢あさひ",
+    "sc_黛冬優子",
+    "sc_浅倉透",
+    "sc_市川雛菜",
+    "sc_樋口円香",
+    "sc_福丸小糸",
+    "sc_七草にちか",
+    "sc_緋田美琴",
+    "sc_斑鳩ルカ",
+    "sc_鈴木羽那",
+    "sc_郁田はるき"
+   ],
+   "unit_names": []
   }
  ],
  "songs": [
@@ -7310,6 +10865,15 @@
    "release_date": "2025-11-10"
   },
   {
+   "id": "765as_ダンスダンスダンス",
+   "title": "ダンス・ダンス・ダンス",
+   "title_kana": "だんすだんすだんす",
+   "brand_id": "765as",
+   "song_type": "all",
+   "unit_name": null,
+   "release_date": "2021-12-09"
+  },
+  {
    "id": "gakuen_love_joy",
    "title": "Love & Joy",
    "title_kana": "らぶあんどじょい",
@@ -7380,15 +10944,6 @@
    "song_type": "unit",
    "unit_name": "CLEVER CLOVER",
    "release_date": "2022-01-18"
-  },
-  {
-   "id": "765as_ダンスダンスダンス",
-   "title": "ダンス・ダンス・ダンス",
-   "title_kana": "だんすだんすだんす",
-   "brand_id": "765as",
-   "song_type": "all",
-   "unit_name": null,
-   "release_date": "2021-12-09"
   },
   {
    "id": "765as_crimson_lovers",
