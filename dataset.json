@@ -6,7 +6,7 @@
   "notes": [
    "バージョン違い（Game Size、ユニットVer.等）は親曲にまとめた",
    "283体操と音源再生（DJ/BGM）は数えない",
-   "フェス・合同ではシャニマス名義とシャニマス参加の合同曲だけを母数に数え、他ブランド・他コンテンツ名義の曲は参考記録として表示のみ（未回収一覧には載せない）",
+   "シャニマス名義とシャニマス参加の合同曲だけを母数に数え、他ブランド・他コンテンツ名義の曲はカテゴリによらず参考記録として表示のみ（未回収一覧には載せない）",
    "現地参加できない公演（無観客・オンライン・配信番組）は配信イベントカテゴリに分けた",
    "未披露曲は母数に含めない",
    "他ブランドとの合同曲は、オリジナルメンバーの個人選択時だけ母数に数える",
@@ -2119,11 +2119,12 @@
    "venue": "リアルタイム配信(スペシャルステージ配信ASOBISTAGE／会場：東京・MIRAIKEN studio)",
    "category": "stream",
    "song_ids": [
-    "765as_the_idolmster",
-    "765as_ready",
     "765as_grtitude"
    ],
-   "reference_song_ids": [],
+   "reference_song_ids": [
+    "765as_the_idolmster",
+    "765as_ready"
+   ],
    "cast_ids": [
     "sc_白瀬咲耶",
     "sc_杜野凛世"
@@ -3740,11 +3741,12 @@
    "venue": "アイドルマスター公式YouTubeチャンネル「アイマスチャンネル」／ラブライブ！シリーズ公式YouTubeチャンネル",
    "category": "stream",
    "song_ids": [
-    "sc_合縁事変",
     "sc_wandering_dream_chaser",
     "765as_異次元bigbang"
    ],
-   "reference_song_ids": [],
+   "reference_song_ids": [
+    "sc_合縁事変"
+   ],
    "cast_ids": [
     "sc_黛冬優子"
    ],
@@ -8979,30 +8981,6 @@
    "release_date": "2021-07-31"
   },
   {
-   "original_member_ids": [],
-   "original_performed_member_ids": [],
-   "original_performed_show_ids": {},
-   "id": "765as_the_idolmster",
-   "title": "THE IDOLM@STER",
-   "title_kana": "あいどるますたー",
-   "brand_id": "765as",
-   "song_type": "all",
-   "unit_name": null,
-   "release_date": "2005-07-26"
-  },
-  {
-   "original_member_ids": [],
-   "original_performed_member_ids": [],
-   "original_performed_show_ids": {},
-   "id": "765as_ready",
-   "title": "READY!!",
-   "title_kana": "れでぃ",
-   "brand_id": "765as",
-   "song_type": "all",
-   "unit_name": null,
-   "release_date": "2011-06-25"
-  },
-  {
    "original_member_ids": [
     "sc_白瀬咲耶",
     "sc_小宮果穂",
@@ -9041,6 +9019,30 @@
    "song_type": "all",
    "unit_name": "Project LUMINOUS",
    "release_date": "2021-10-06"
+  },
+  {
+   "original_member_ids": [],
+   "original_performed_member_ids": [],
+   "original_performed_show_ids": {},
+   "id": "765as_the_idolmster",
+   "title": "THE IDOLM@STER",
+   "title_kana": "あいどるますたー",
+   "brand_id": "765as",
+   "song_type": "all",
+   "unit_name": null,
+   "release_date": "2005-07-26"
+  },
+  {
+   "original_member_ids": [],
+   "original_performed_member_ids": [],
+   "original_performed_show_ids": {},
+   "id": "765as_ready",
+   "title": "READY!!",
+   "title_kana": "れでぃ",
+   "brand_id": "765as",
+   "song_type": "all",
+   "unit_name": null,
+   "release_date": "2011-06-25"
   },
   {
    "original_member_ids": [],
@@ -9970,18 +9972,6 @@
    "release_date": "2023-10-21"
   },
   {
-   "original_member_ids": [],
-   "original_performed_member_ids": [],
-   "original_performed_show_ids": {},
-   "id": "sc_合縁事変",
-   "title": "合縁事変",
-   "title_kana": "あいえんじへん",
-   "brand_id": "other",
-   "song_type": "cover",
-   "unit_name": null,
-   "release_date": null
-  },
-  {
    "original_member_ids": [
     "sc_月岡恋鐘"
    ],
@@ -10000,6 +9990,18 @@
    "song_type": "unit",
    "unit_name": null,
    "release_date": "2023-11-08"
+  },
+  {
+   "original_member_ids": [],
+   "original_performed_member_ids": [],
+   "original_performed_show_ids": {},
+   "id": "sc_合縁事変",
+   "title": "合縁事変",
+   "title_kana": "あいえんじへん",
+   "brand_id": "other",
+   "song_type": "cover",
+   "unit_name": null,
+   "release_date": null
   },
   {
    "original_member_ids": [],
