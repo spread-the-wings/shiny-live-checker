@@ -4,6 +4,29 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
+    <!-- iOS Safariのステータスバー／アドレスバー周りの色。青空／夜空の
+         上端の色に合わせ、テーマ切替時はApp側で書き換える -->
+    <meta name="theme-color" id="theme-color" content="#79b6f0" />
+    <script>
+      // 初期表示でバー周りの色とテーマがずれないよう、保存済み設定と
+      // OS設定から先に決める（App側の反映と同じ規則）
+      try {
+        var saved = JSON.parse(
+          localStorage.getItem("shiny-live-checker-settings-v1") || "{}",
+        );
+        var theme = saved.theme;
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.dataset.theme = theme;
+        }
+        var dark =
+          theme === "dark" ||
+          (theme !== "light" &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document
+          .getElementById("theme-color")
+          .setAttribute("content", dark ? "#070d24" : "#79b6f0");
+      } catch (e) {}
+    </script>
     <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
          lives outside the space's routes and fails auth. -->
     <link rel="icon" href="data:," />
@@ -41,7 +64,7 @@
       content="https://spread-the-wings.github.io/shiny-live-checker/og-image.png"
     />
     
-  <link rel="stylesheet" crossorigin href="./assets/index-cg6t7wv9.css"><script type="module" crossorigin src="./assets/index-7qrar2h2.js"></script></head>
+  <link rel="stylesheet" crossorigin href="./assets/index-7tedk0qa.css"><script type="module" crossorigin src="./assets/index-w6mm79az.js"></script></head>
   <body>
     <div
       data-generated-space-root=""
