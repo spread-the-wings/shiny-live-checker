@@ -64,7 +64,7 @@
 
 - GSAP — Standard "no charge" license (https://gsap.com/standard-license). Copyright (c) 2008-2025, GreenSock. All rights reserved.
 
-UIアイコンは Lucide を ISC License の条件に従って使用しています（外部CDNには依存せず、JSバンドルに含めています。羽アイコンだけ装飾として自作SVGです）。
+UIアイコンは Lucide を ISC License の条件に従って使用しています（外部CDNには依存せず、JSバンドルに含めています。羽アイコンだけ装飾として、共有画像のグラデーション羽根（塗り100%）をcanvasで描いています）。
 
 - Lucide — ISC License. Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
 
