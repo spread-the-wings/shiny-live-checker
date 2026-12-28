@@ -36,6 +36,7 @@
 - オーケストラコンサート2公演（2022-11-12 DAY1、2025-07-21 夜公演）はキャラクター映像の歌唱のため、フェス・合同ではなくxR区分にしています。カードに「キャラクター映像の歌唱のためxR区分」と注記し、xRトグルがONのときだけ集計対象になります。
 - 母数の目安（全員）: 初期設定（単独＋xR＋リリイベ）275曲・147公演、全カテゴリONでも275曲・205公演（集計対象外の2公演を除く）。配信イベントのみで披露された『THE IDOLM@STER』『READY!!』『合縁事変』は他ブランド・他コンテンツ名義のため参考記録で、母数には入りません。
 - 背景はthree.jsによる青空（ライト）／夜空（ダーク）のアニメーションで、OSのテーマ設定に連動します。「動きを減らす」設定では静止し、非表示タブでは描画を止めます。three.jsはJSバンドルに含まれ、外部CDNには依存しません。
+- ページ内のアニメーション（初期表示のフェード、集計の数字・バーの変化、タブ切替、セットリスト展開、ダイアログ表示など）はGSAPによる短い動きだけで、操作を待たせません。「動きを減らす」設定では止まり、GSAPが読み込めなくても内容と操作は成立します。GSAPもJSバンドルに含まれ、外部CDNには依存しません。
 
 ## 出典・ライセンス
 
@@ -56,6 +57,10 @@
 - React / React DOM / Scheduler — MIT License. Copyright (c) Meta Platforms, Inc. and affiliates.
 - three.js — MIT License. Copyright © 2010-2026 three.js authors.
 - Tailwind CSS — MIT License. Copyright (c) Tailwind Labs, Inc.
+
+次のソフトウェアを GSAP Standard License の条件に従って使用しています。
+
+- GSAP — Standard "no charge" license (https://gsap.com/standard-license). Copyright (c) 2008-2025, GreenSock. All rights reserved.
 
 ### 非公式ファンツール
 
