@@ -8831,7 +8831,65 @@
      "sh_shiny_the_first_refrac7ions_still_blue_2"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_櫻木真乃": [
+     "sh_L0665"
+    ],
+    "sc_風野灯織": [
+     "sh_L0665"
+    ],
+    "sc_八宮めぐる": [
+     "sh_L0665"
+    ],
+    "sc_月岡恋鐘": [
+     "sh_L0865"
+    ],
+    "sc_田中摩美々": [
+     "sh_L0865"
+    ],
+    "sc_白瀬咲耶": [
+     "sh_L0865"
+    ],
+    "sc_三峰結華": [
+     "sh_L0865"
+    ],
+    "sc_幽谷霧子": [
+     "sh_L0865"
+    ],
+    "sc_有栖川夏葉": [
+     "sh_L0774"
+    ],
+    "sc_大崎甘奈": [
+     "sh_L0865"
+    ],
+    "sc_大崎甜花": [
+     "sh_L0865"
+    ],
+    "sc_桑山千雪": [
+     "sh_L0865"
+    ],
+    "sc_黛冬優子": [
+     "sh_L0774"
+    ],
+    "sc_浅倉透": [
+     "sh_L0865"
+    ],
+    "sc_樋口円香": [
+     "sh_L0865"
+    ],
+    "sc_福丸小糸": [
+     "sh_L0865"
+    ],
+    "sc_市川雛菜": [
+     "sh_L0865"
+    ],
+    "sc_七草にちか": [
+     "sh_L0865"
+    ],
+    "sc_緋田美琴": [
+     "sh_L0865"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -10244,7 +10302,17 @@
      "sh_L0905"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_和泉愛依": [
+     "sh_L0905"
+    ],
+    "sc_鈴木羽那": [
+     "sh_L0905"
+    ],
+    "sc_郁田はるき": [
+     "sh_L0905"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -10520,7 +10588,17 @@
     "sc_鈴木羽那": [],
     "sc_郁田はるき": []
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_小宮果穂": [
+     "sh_L0887"
+    ],
+    "sc_芹沢あさひ": [
+     "sh_L0887"
+    ],
+    "sc_七草にちか": [
+     "sh_L0887"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -11889,7 +11967,14 @@
      "sh_L0904"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_福丸小糸": [
+     "sh_L0904"
+    ],
+    "sc_斑鳩ルカ": [
+     "sh_L0904"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -12564,7 +12649,11 @@
      "sh_L0689"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_櫻木真乃": [
+     "sh_L0695"
+    ]
+   },
    "original_member_ids": [
     "sc_櫻木真乃",
     "sc_風野灯織",
@@ -13198,7 +13287,26 @@
      "sh_L1236"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_櫻木真乃": [
+     "sh_L0887"
+    ],
+    "sc_八宮めぐる": [
+     "sh_L0887"
+    ],
+    "sc_月岡恋鐘": [
+     "sh_L0887"
+    ],
+    "sc_三峰結華": [
+     "sh_L0887"
+    ],
+    "sc_幽谷霧子": [
+     "sh_L0887"
+    ],
+    "sc_七草にちか": [
+     "sh_L0887"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -13755,58 +13863,81 @@
    },
    "medley_member_show_ids": {
     "sc_櫻木真乃": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810",
+     "sh_L0866"
     ],
     "sc_風野灯織": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0866"
     ],
     "sc_八宮めぐる": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810",
+     "sh_L0866"
     ],
     "sc_月岡恋鐘": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_田中摩美々": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_白瀬咲耶": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_三峰結華": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_幽谷霧子": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_小宮果穂": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0866"
     ],
     "sc_園田智代子": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0866"
+    ],
+    "sc_西城樹里": [
+     "sh_L0866"
     ],
     "sc_杜野凛世": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0866"
     ],
     "sc_有栖川夏葉": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0866"
     ],
     "sc_大崎甘奈": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_大崎甜花": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_桑山千雪": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_芹沢あさひ": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0866"
     ],
     "sc_黛冬優子": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0866"
     ],
     "sc_和泉愛依": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0866"
     ],
     "sc_浅倉透": [
      "sh_L0751"
@@ -13821,10 +13952,21 @@
      "sh_L0751"
     ],
     "sc_七草にちか": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
     ],
     "sc_緋田美琴": [
-     "sh_L0751"
+     "sh_L0751",
+     "sh_L0810"
+    ],
+    "sc_斑鳩ルカ": [
+     "sh_L0866"
+    ],
+    "sc_鈴木羽那": [
+     "sh_L0866"
+    ],
+    "sc_郁田はるき": [
+     "sh_L0866"
     ]
    },
    "original_member_ids": [],
@@ -14078,7 +14220,17 @@
      "sh_L0904"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_樋口円香": [
+     "sh_L0904"
+    ],
+    "sc_福丸小糸": [
+     "sh_L0904"
+    ],
+    "sc_緋田美琴": [
+     "sh_L0904"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -14364,7 +14516,17 @@
      "sh_L0886"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_斑鳩ルカ": [
+     "sh_L0886"
+    ],
+    "sc_鈴木羽那": [
+     "sh_L0886"
+    ],
+    "sc_郁田はるき": [
+     "sh_L0886"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -14734,8 +14896,7 @@
     "sc_大崎甘奈",
     "sc_芹沢あさひ",
     "sc_樋口円香",
-    "sc_緋田美琴",
-    "sc_鈴木羽那"
+    "sc_緋田美琴"
    ],
    "performed_member_show_ids": {
     "sc_櫻木真乃": [
@@ -14813,8 +14974,7 @@
     "sc_緋田美琴": [
      "sh_L0688",
      "sh_L0689"
-    ],
-    "sc_鈴木羽那": []
+    ]
    },
    "medley_member_show_ids": {},
    "original_member_ids": [],
@@ -14837,8 +14997,7 @@
     "sc_杜野凛世",
     "sc_大崎甜花",
     "sc_和泉愛依",
-    "sc_福丸小糸",
-    "sc_斑鳩ルカ"
+    "sc_福丸小糸"
    ],
    "performed_member_show_ids": {
     "sc_風野灯織": [
@@ -14941,8 +15100,7 @@
     "sc_黛冬優子",
     "sc_浅倉透",
     "sc_市川雛菜",
-    "sc_七草にちか",
-    "sc_郁田はるき"
+    "sc_七草にちか"
    ],
    "performed_member_show_ids": {
     "sc_八宮めぐる": [
@@ -15061,8 +15219,7 @@
     "sc_斑鳩ルカ": [
      "sh_L0886",
      "sh_L0887"
-    ],
-    "sc_郁田はるき": []
+    ]
    },
    "medley_member_show_ids": {},
    "original_member_ids": [],
@@ -15227,7 +15384,14 @@
      "sh_L0905"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_七草にちか": [
+     "sh_L0905"
+    ],
+    "sc_緋田美琴": [
+     "sh_L0905"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -15261,6 +15425,12 @@
     ]
    },
    "medley_member_show_ids": {
+    "sc_櫻木真乃": [
+     "sh_L0904"
+    ],
+    "sc_八宮めぐる": [
+     "sh_L0904"
+    ],
     "sc_芹沢あさひ": [
      "sh_283_production_solo_live_collection_-master_showpiece-_1"
     ]
@@ -15926,7 +16096,44 @@
      "sh_L1183"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_小宮果穂": [
+     "sh_L0809"
+    ],
+    "sc_園田智代子": [
+     "sh_L0809"
+    ],
+    "sc_西城樹里": [
+     "sh_L0809"
+    ],
+    "sc_杜野凛世": [
+     "sh_L0809"
+    ],
+    "sc_有栖川夏葉": [
+     "sh_L0809"
+    ],
+    "sc_芹沢あさひ": [
+     "sh_L0809"
+    ],
+    "sc_黛冬優子": [
+     "sh_L0809"
+    ],
+    "sc_和泉愛依": [
+     "sh_L0809"
+    ],
+    "sc_浅倉透": [
+     "sh_L0809"
+    ],
+    "sc_樋口円香": [
+     "sh_L0809"
+    ],
+    "sc_福丸小糸": [
+     "sh_L0809"
+    ],
+    "sc_市川雛菜": [
+     "sh_L0809"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -16036,7 +16243,20 @@
    },
    "medley_member_show_ids": {
     "sc_白瀬咲耶": [
-     "sh_283_production_solo_live_collection_-master_showpiece-_1"
+     "sh_283_production_solo_live_collection_-master_showpiece-_1",
+     "sh_L0887"
+    ],
+    "sc_西城樹里": [
+     "sh_L0887"
+    ],
+    "sc_和泉愛依": [
+     "sh_L0887"
+    ],
+    "sc_浅倉透": [
+     "sh_L0887"
+    ],
+    "sc_七草にちか": [
+     "sh_L0887"
     ]
    },
    "original_member_ids": [],
@@ -16084,8 +16304,20 @@
     ]
    },
    "medley_member_show_ids": {
+    "sc_白瀬咲耶": [
+     "sh_L0905"
+    ],
+    "sc_杜野凛世": [
+     "sh_L0905"
+    ],
     "sc_大崎甜花": [
      "sh_283_production_solo_live_collection_-master_showpiece-_2"
+    ],
+    "sc_桑山千雪": [
+     "sh_L0905"
+    ],
+    "sc_和泉愛依": [
+     "sh_L0905"
     ]
    },
    "original_member_ids": [],
@@ -16126,8 +16358,17 @@
     ]
    },
    "medley_member_show_ids": {
+    "sc_園田智代子": [
+     "sh_L0905"
+    ],
     "sc_黛冬優子": [
      "sh_283_production_solo_live_collection_-master_showpiece-_2"
+    ],
+    "sc_和泉愛依": [
+     "sh_L0905"
+    ],
+    "sc_福丸小糸": [
+     "sh_L0905"
     ]
    },
    "original_member_ids": [],
@@ -16513,8 +16754,18 @@
     ]
    },
    "medley_member_show_ids": {
+    "sc_八宮めぐる": [
+     "sh_L0886"
+    ],
     "sc_有栖川夏葉": [
-     "sh_283_production_solo_live_collection_-master_showpiece-_1"
+     "sh_283_production_solo_live_collection_-master_showpiece-_1",
+     "sh_L0886"
+    ],
+    "sc_緋田美琴": [
+     "sh_L0886"
+    ],
+    "sc_鈴木羽那": [
+     "sh_L0886"
     ]
    },
    "original_member_ids": [],
@@ -16870,10 +17121,17 @@
    },
    "medley_member_show_ids": {
     "sc_八宮めぐる": [
+     "sh_L0886",
      "sh_L1210"
+    ],
+    "sc_月岡恋鐘": [
+     "sh_L0886"
     ],
     "sc_園田智代子": [
      "sh_283_production_solo_live_collection_-master_showpiece-_2"
+    ],
+    "sc_斑鳩ルカ": [
+     "sh_L0886"
     ]
    },
    "original_member_ids": [],
@@ -17146,7 +17404,20 @@
      "sh_L0887"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_浅倉透": [
+     "sh_L0887"
+    ],
+    "sc_樋口円香": [
+     "sh_L0887"
+    ],
+    "sc_福丸小糸": [
+     "sh_L0887"
+    ],
+    "sc_市川雛菜": [
+     "sh_L0887"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -17399,7 +17670,20 @@
      "sh_L0886"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_八宮めぐる": [
+     "sh_L0886"
+    ],
+    "sc_大崎甘奈": [
+     "sh_L0886"
+    ],
+    "sc_福丸小糸": [
+     "sh_L0886"
+    ],
+    "sc_市川雛菜": [
+     "sh_L0886"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -17711,7 +17995,17 @@
      "sh_the_idolm@ster_shiny_colors_8th_live_ito_yume_2"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_三峰結華": [
+     "sh_L0905"
+    ],
+    "sc_和泉愛依": [
+     "sh_L0905"
+    ],
+    "sc_浅倉透": [
+     "sh_L0905"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -17739,7 +18033,17 @@
      "sh_L0904"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_大崎甘奈": [
+     "sh_L0904"
+    ],
+    "sc_大崎甜花": [
+     "sh_L0904"
+    ],
+    "sc_桑山千雪": [
+     "sh_L0904"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -17871,7 +18175,20 @@
    },
    "medley_member_show_ids": {
     "sc_小宮果穂": [
-     "sh_L0809"
+     "sh_L0809",
+     "sh_L0905"
+    ],
+    "sc_園田智代子": [
+     "sh_L0905"
+    ],
+    "sc_西城樹里": [
+     "sh_L0905"
+    ],
+    "sc_杜野凛世": [
+     "sh_L0905"
+    ],
+    "sc_有栖川夏葉": [
+     "sh_L0905"
     ]
    },
    "original_member_ids": [],
@@ -18056,7 +18373,17 @@
      "sh_L0921"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_芹沢あさひ": [
+     "sh_L0887"
+    ],
+    "sc_黛冬優子": [
+     "sh_L0887"
+    ],
+    "sc_和泉愛依": [
+     "sh_L0887"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -18169,7 +18496,23 @@
      "sh_L1012"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_月岡恋鐘": [
+     "sh_L0886"
+    ],
+    "sc_田中摩美々": [
+     "sh_L0886"
+    ],
+    "sc_白瀬咲耶": [
+     "sh_L0886"
+    ],
+    "sc_三峰結華": [
+     "sh_L0886"
+    ],
+    "sc_幽谷霧子": [
+     "sh_L0886"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -18631,7 +18974,47 @@
      "sh_L1209"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_月岡恋鐘": [
+     "sh_L1209"
+    ],
+    "sc_田中摩美々": [
+     "sh_L1209"
+    ],
+    "sc_白瀬咲耶": [
+     "sh_L1209"
+    ],
+    "sc_三峰結華": [
+     "sh_L1209"
+    ],
+    "sc_幽谷霧子": [
+     "sh_L1209"
+    ],
+    "sc_大崎甘奈": [
+     "sh_L1209"
+    ],
+    "sc_大崎甜花": [
+     "sh_L1209"
+    ],
+    "sc_桑山千雪": [
+     "sh_L1209"
+    ],
+    "sc_七草にちか": [
+     "sh_L1209"
+    ],
+    "sc_緋田美琴": [
+     "sh_L1209"
+    ],
+    "sc_斑鳩ルカ": [
+     "sh_L1209"
+    ],
+    "sc_鈴木羽那": [
+     "sh_L1209"
+    ],
+    "sc_郁田はるき": [
+     "sh_L1209"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -19235,7 +19618,17 @@
      "sh_L0904"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_有栖川夏葉": [
+     "sh_L0904"
+    ],
+    "sc_福丸小糸": [
+     "sh_L0904"
+    ],
+    "sc_七草にちか": [
+     "sh_L0904"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -19300,7 +19693,20 @@
      "sh_L0886"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_八宮めぐる": [
+     "sh_L0886"
+    ],
+    "sc_黛冬優子": [
+     "sh_L0886"
+    ],
+    "sc_樋口円香": [
+     "sh_L0886"
+    ],
+    "sc_七草にちか": [
+     "sh_L0886"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -19601,7 +20007,20 @@
      "sh_L0887"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_西城樹里": [
+     "sh_L0887"
+    ],
+    "sc_大崎甜花": [
+     "sh_L0887"
+    ],
+    "sc_七草にちか": [
+     "sh_L0887"
+    ],
+    "sc_郁田はるき": [
+     "sh_L0887"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -20671,6 +21090,18 @@
     ]
    },
    "medley_member_show_ids": {
+    "sc_櫻木真乃": [
+     "sh_L0904"
+    ],
+    "sc_幽谷霧子": [
+     "sh_L0904"
+    ],
+    "sc_大崎甜花": [
+     "sh_L0904"
+    ],
+    "sc_福丸小糸": [
+     "sh_L0904"
+    ],
     "sc_七草にちか": [
      "sh_283_production_solo_live_collection_-master_showpiece-_2"
     ]
@@ -22484,7 +22915,17 @@
      "sh_the_idolm@ster_shiny_colors_8th_live_ito_yume_1"
     ]
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_芹沢あさひ": [
+     "sh_L1248"
+    ],
+    "sc_黛冬優子": [
+     "sh_L1248"
+    ],
+    "sc_和泉愛依": [
+     "sh_L1248"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
@@ -24032,7 +24473,50 @@
     "sc_鈴木羽那": [],
     "sc_郁田はるき": []
    },
-   "medley_member_show_ids": {},
+   "medley_member_show_ids": {
+    "sc_櫻木真乃": [
+     "sh_L1210"
+    ],
+    "sc_風野灯織": [
+     "sh_L1210"
+    ],
+    "sc_八宮めぐる": [
+     "sh_L1210"
+    ],
+    "sc_小宮果穂": [
+     "sh_L1210"
+    ],
+    "sc_西城樹里": [
+     "sh_L1210"
+    ],
+    "sc_杜野凛世": [
+     "sh_L1210"
+    ],
+    "sc_有栖川夏葉": [
+     "sh_L1210"
+    ],
+    "sc_芹沢あさひ": [
+     "sh_L1210"
+    ],
+    "sc_黛冬優子": [
+     "sh_L1210"
+    ],
+    "sc_和泉愛依": [
+     "sh_L1210"
+    ],
+    "sc_浅倉透": [
+     "sh_L1210"
+    ],
+    "sc_樋口円香": [
+     "sh_L1210"
+    ],
+    "sc_福丸小糸": [
+     "sh_L1210"
+    ],
+    "sc_市川雛菜": [
+     "sh_L1210"
+    ]
+   },
    "original_member_ids": [],
    "original_performed_member_ids": [],
    "original_performed_show_ids": {},
